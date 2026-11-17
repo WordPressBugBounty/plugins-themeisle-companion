@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'codeinwp/themeisle-companion',
-        'pretty_version' => 'v3.0.13',
-        'version' => '3.0.13.0',
-        'reference' => '71f20253b89963214714145ded9d87e2dac5e126',
+        'pretty_version' => 'v3.0.14',
+        'version' => '3.0.14.0',
+        'reference' => 'cfa45592af706142ef3fed60097dce00abb192af',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -29,9 +29,9 @@
             'dev_requirement' => false,
         ),
         'codeinwp/themeisle-companion' => array(
-            'pretty_version' => 'v3.0.13',
-            'version' => '3.0.13.0',
-            'reference' => '71f20253b89963214714145ded9d87e2dac5e126',
+            'pretty_version' => 'v3.0.14',
+            'version' => '3.0.14.0',
+            'reference' => 'cfa45592af706142ef3fed60097dce00abb192af',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
