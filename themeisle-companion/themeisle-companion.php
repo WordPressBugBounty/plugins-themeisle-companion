@@ -15,7 +15,7 @@
  * Plugin Name:       Orbit Fox Companion
  * Plugin URI:        https://orbitfox.com/
  * Description:       This swiss-knife plugin comes with a quality template library, menu/sharing icons modules, Gutenberg blocks, and newly added Elementor/BeaverBuilder page builder widgets on each release.
- * Version:           3.0.14
+ * Version:           3.0.15
  * Author:            Themeisle
  * Author URI:        https://orbitfox.com/
  * License:           GPL-2.0+
@@ -119,6 +119,22 @@ function run_orbit_fox() {
 					__( 'Show share buttons for Facebook, X and LinkedIn only, on the left side.', 'themeisle-companion' ),
 				),
 				'ability_prefix' => 'orbit-fox',
+			);
+		}
+	);
+
+	add_filter(
+		'themeisle_companion_support_hub_metadata',
+		function () {
+			return array(
+				'is_pro' => false,
+				'links'  => array(
+					array(
+						'icon' => 'groups',
+						'text' => __( 'Community Forum', 'themeisle-companion' ),
+						'url'  => 'https://wordpress.org/support/plugin/themeisle-companion/',
+					),
+				),
 			);
 		}
 	);

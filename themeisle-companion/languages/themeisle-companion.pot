@@ -2,10 +2,10 @@
 # This file is distributed under the GPL-2.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Orbit Fox Companion 3.0.14\n"
+"Project-Id-Version: Orbit Fox Companion 3.0.15\n"
 "Report-Msgid-Bugs-To: "
 "https://github.com/Codeinwp/themeisle-companion/issues\n"
-"POT-Creation-Date: 2026-11-16 20:23:47+00:00\n"
+"POT-Creation-Date: 2026-12-02 13:38:55+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -27,7 +27,7 @@ msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/services/obfx-services.php:70
 #: obfx_modules/beaver-widgets/modules/services/services.php:65
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:510
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:524
 msgid "1"
 msgstr ""
 
@@ -304,6 +304,11 @@ msgstr ""
 msgid "Beta module"
 msgstr ""
 
+#: core/includes/class-orbit-fox-svg-compatibility.php:159
+#: obfx_modules/svg-uploads/init.php:171
+msgid "This SVG can not be sanitized!"
+msgstr ""
+
 #: obfx_modules/beaver-widgets/custom-fields/toggle-field/toggle_field.php:26
 msgid "Yes"
 msgstr ""
@@ -318,8 +323,8 @@ msgstr ""
 
 #: obfx_modules/beaver-widgets/inc/common-functions.php:26
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:361
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:790
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:836
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:799
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:850
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:862
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:539
 msgid "Padding"
@@ -327,7 +332,7 @@ msgstr ""
 
 #: obfx_modules/beaver-widgets/inc/common-functions.php:30
 #: obfx_modules/beaver-widgets/modules/post-grid/includes/loop-settings.php:218
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:384
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:398
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:248
 #: obfx_modules/reading-progress-bar/init.php:210
 msgid "Top"
@@ -347,7 +352,7 @@ msgstr ""
 
 #: obfx_modules/beaver-widgets/inc/common-functions.php:36
 #: obfx_modules/beaver-widgets/modules/post-grid/includes/loop-settings.php:220
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:386
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:400
 #: obfx_modules/reading-progress-bar/init.php:211
 msgid "Bottom"
 msgstr ""
@@ -370,13 +375,13 @@ msgstr ""
 #: obfx_modules/beaver-widgets/modules/services/services.php:107
 #: obfx_modules/beaver-widgets/modules/services/services.php:186
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/contact_admin.php:147
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:373
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:849
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:382
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:858
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/newsletter_admin.php:186
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/registration_admin.php:121
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:650
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:686
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:732
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:664
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:700
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:746
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:311
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:244
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:354
@@ -402,13 +407,13 @@ msgstr ""
 #: obfx_modules/beaver-widgets/modules/services/services.php:109
 #: obfx_modules/beaver-widgets/modules/services/services.php:188
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/contact_admin.php:155
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:381
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:857
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:390
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:866
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/newsletter_admin.php:194
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/registration_admin.php:129
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:658
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:694
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:740
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:672
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:708
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:754
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:319
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:252
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:362
@@ -437,8 +442,8 @@ msgid "Transform"
 msgstr ""
 
 #: obfx_modules/beaver-widgets/inc/common-functions.php:89
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:470
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:577
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:479
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:586
 msgid "None"
 msgstr ""
 
@@ -459,9 +464,9 @@ msgid "Font style"
 msgstr ""
 
 #: obfx_modules/beaver-widgets/inc/common-functions.php:100
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:412
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:640
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1257
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:421
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:649
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1271
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:906
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:574
 msgid "Normal"
@@ -501,22 +506,22 @@ msgid "Custom Query"
 msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/post-grid/includes/loop-settings.php:33
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:192
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:206
 msgid "Post Type"
 msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/post-grid/includes/loop-settings.php:43
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:291
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:305
 msgid "Order"
 msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/post-grid/includes/loop-settings.php:45
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:295
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:309
 msgid "Descending"
 msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/post-grid/includes/loop-settings.php:46
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:294
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:308
 msgid "Ascending"
 msgstr ""
 
@@ -528,7 +533,7 @@ msgstr ""
 #: obfx_modules/beaver-widgets/modules/post-grid/obfx-post-grid.php:216
 #: obfx_modules/beaver-widgets/modules/post-grid/post-grid.php:212
 #: obfx_modules/companion-legacy/inc/zerif-lite/widgets/widget-testimonial.php:178
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:494
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:508
 msgid "Author"
 msgstr ""
 
@@ -539,8 +544,8 @@ msgstr ""
 #: obfx_modules/beaver-widgets/modules/post-grid/includes/loop-settings.php:61
 #: obfx_modules/beaver-widgets/modules/post-grid/obfx-post-grid.php:217
 #: obfx_modules/beaver-widgets/modules/post-grid/post-grid.php:213
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:277
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:495
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:291
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:509
 msgid "Date"
 msgstr ""
 
@@ -565,7 +570,7 @@ msgid "Meta Value (Numeric)"
 msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/post-grid/includes/loop-settings.php:67
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:281
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:295
 msgid "Random"
 msgstr ""
 
@@ -578,9 +583,9 @@ msgstr ""
 #: obfx_modules/companion-legacy/inc/shop-isle/customizer.php:297
 #: obfx_modules/companion-legacy/inc/shop-isle/customizer.php:389
 #: obfx_modules/companion-legacy/inc/zerif-lite/widgets/widget-focus.php:181
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:278
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:415
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:953
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:292
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:429
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:967
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:121
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:122
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:376
@@ -639,7 +644,7 @@ msgid "Vertical align"
 msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/post-grid/includes/loop-settings.php:219
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:385
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:399
 msgid "Middle"
 msgstr ""
 
@@ -648,13 +653,13 @@ msgid "Display type"
 msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/post-grid/includes/loop-settings.php:234
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:233
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:247
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:467
 msgid "Grid"
 msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/post-grid/includes/loop-settings.php:235
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:234
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:248
 msgid "List"
 msgstr ""
 
@@ -741,13 +746,13 @@ msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/post-grid/obfx-post-grid.php:87
 #: obfx_modules/beaver-widgets/modules/post-grid/post-grid.php:83
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:348
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:362
 msgid "Image size"
 msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/post-grid/obfx-post-grid.php:94
 #: obfx_modules/beaver-widgets/modules/post-grid/post-grid.php:90
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:380
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:394
 msgid "Image alignment"
 msgstr ""
 
@@ -768,13 +773,13 @@ msgstr ""
 #: obfx_modules/beaver-widgets/modules/services/services.php:108
 #: obfx_modules/beaver-widgets/modules/services/services.php:187
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/contact_admin.php:151
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:377
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:853
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:386
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:862
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/newsletter_admin.php:190
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/registration_admin.php:125
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:654
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:690
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:736
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:668
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:704
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:750
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:315
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:358
 msgid "Center"
@@ -880,29 +885,29 @@ msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/post-grid/obfx-post-grid.php:213
 #: obfx_modules/beaver-widgets/modules/post-grid/post-grid.php:209
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:488
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:502
 #: obfx_modules/reading-progress-bar/init.php:221
 msgid "Display"
 msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/post-grid/obfx-post-grid.php:218
 #: obfx_modules/beaver-widgets/modules/post-grid/post-grid.php:214
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:203
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:217
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:496
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:231
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:510
 #: obfx_modules/elementor-extra-widgets/widgets/wp/eaw-posts-widget-plus.php:173
 msgid "Category"
 msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/post-grid/obfx-post-grid.php:219
 #: obfx_modules/beaver-widgets/modules/post-grid/post-grid.php:215
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:497
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:511
 msgid "Tags"
 msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/post-grid/obfx-post-grid.php:220
 #: obfx_modules/beaver-widgets/modules/post-grid/post-grid.php:216
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:498
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:512
 msgid "Comments"
 msgstr ""
 
@@ -938,14 +943,14 @@ msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/post-grid/obfx-post-grid.php:283
 #: obfx_modules/beaver-widgets/modules/post-grid/post-grid.php:279
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:620
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:621
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:634
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:635
 msgid "Read more"
 msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/post-grid/obfx-post-grid.php:293
 #: obfx_modules/beaver-widgets/modules/post-grid/post-grid.php:289
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:367
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:376
 msgid "Text alignment"
 msgstr ""
 
@@ -980,8 +985,8 @@ msgstr ""
 #: obfx_modules/beaver-widgets/modules/pricing-table/pricing-table.php:50
 #: obfx_modules/beaver-widgets/modules/services/obfx-services.php:53
 #: obfx_modules/beaver-widgets/modules/services/services.php:48
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:550
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1091
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:564
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1105
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:340
 msgid "Content"
 msgstr ""
@@ -1078,8 +1083,8 @@ msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/pricing-table/obfx-pricing-table.php:113
 #: obfx_modules/beaver-widgets/modules/pricing-table/pricing-table.php:108
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:592
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1149
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:606
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1163
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:190
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:191
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:574
@@ -1149,10 +1154,10 @@ msgstr ""
 #: obfx_modules/beaver-widgets/modules/pricing-table/obfx-pricing-table.php:167
 #: obfx_modules/beaver-widgets/modules/pricing-table/pricing-table.php:157
 #: obfx_modules/beaver-widgets/modules/pricing-table/pricing-table.php:162
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:630
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:605
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:633
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1225
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:639
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:619
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:647
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1239
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:344
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:820
 msgid "Button"
@@ -1160,7 +1165,7 @@ msgstr ""
 
 #: obfx_modules/beaver-widgets/modules/pricing-table/obfx-pricing-table.php:166
 #: obfx_modules/beaver-widgets/modules/pricing-table/pricing-table.php:161
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:619
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:633
 msgid "Button text"
 msgstr ""
 
@@ -1223,7 +1228,7 @@ msgstr ""
 #: obfx_modules/beaver-widgets/modules/pricing-table/obfx-pricing-table.php:266
 #: obfx_modules/beaver-widgets/modules/pricing-table/pricing-table.php:261
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:516
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:112
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:121
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:109
 msgid "Type"
 msgstr ""
@@ -1234,10 +1239,10 @@ msgstr ""
 #: obfx_modules/beaver-widgets/modules/services/obfx-services.php:198
 #: obfx_modules/beaver-widgets/modules/services/services.php:154
 #: obfx_modules/beaver-widgets/modules/services/services.php:193
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:978
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1038
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1116
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1180
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:992
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1052
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1130
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1194
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:402
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:434
 #: obfx_modules/reading-progress-bar/init.php:245
@@ -1348,7 +1353,7 @@ msgstr ""
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:51
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:415
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:450
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:70
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:79
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:259
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:352
 msgid "Text"
@@ -1451,11 +1456,11 @@ msgstr ""
 #: obfx_modules/beaver-widgets/modules/services/services.php:183
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:617
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/contact_admin.php:141
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:843
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:852
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/newsletter_admin.php:180
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/registration_admin.php:115
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:682
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:728
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:696
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:742
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:307
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:348
 msgid "Alignment"
@@ -1585,8 +1590,8 @@ msgstr ""
 #: obfx_modules/companion-legacy/inc/hestia/inc/features/feature-ribbon-section.php:140
 #: obfx_modules/companion-legacy/inc/zerif-lite/widgets/widget-clients.php:120
 #: obfx_modules/companion-legacy/inc/zerif-lite/widgets/widget-focus.php:207
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:399
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:454
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:413
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:468
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:362
 msgid "Link"
 msgstr ""
@@ -1910,8 +1915,8 @@ msgstr ""
 #: obfx_modules/companion-legacy/inc/zerif-lite/widgets/widget-focus.php:221
 #: obfx_modules/companion-legacy/inc/zerif-lite/widgets/widget-team.php:407
 #: obfx_modules/companion-legacy/inc/zerif-lite/widgets/widget-testimonial.php:232
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:320
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:889
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:334
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:903
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:119
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:177
 msgid "Image"
@@ -2079,7 +2084,7 @@ msgstr ""
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/class-themeisle-content-forms-beaver-registration.php:97
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/contact_admin.php:63
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/contact_admin.php:65
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:72
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:81
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/newsletter_admin.php:54
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/newsletter_admin.php:56
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/registration_admin.php:74
@@ -2089,7 +2094,7 @@ msgid "Email"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:53
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:73
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:82
 msgid "Textarea"
 msgstr ""
 
@@ -2097,7 +2102,7 @@ msgstr ""
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/class-themeisle-content-forms-beaver-registration.php:57
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/class-themeisle-content-forms-beaver-registration.php:58
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/class-themeisle-content-forms-beaver-registration.php:95
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:71
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:80
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/registration_admin.php:83
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/registration_admin.php:85
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/registration_admin.php:156
@@ -2105,47 +2110,47 @@ msgid "Password"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:111
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:285
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:294
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:297
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:385
 msgid "Spacing"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:117
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:234
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:243
 msgid "Columns Gap"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:141
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:255
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:264
 msgid "Rows Gap"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:156
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:508
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:150
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:276
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:159
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:285
 msgid "Label"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:160
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:197
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:310
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:419
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:526
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:661
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:739
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:887
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:927
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1270
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1336
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:319
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:428
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:535
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:670
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:748
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:896
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:936
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1284
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1350
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:914
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:961
 msgid "Text Color"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:172
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:324
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:333
 msgid "Mark Color"
 msgstr ""
 
@@ -2158,19 +2163,19 @@ msgstr ""
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:565
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:568
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:571
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:348
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:357
 msgid "Field"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:208
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:438
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:545
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:647
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:728
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:876
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:916
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1288
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1356
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:447
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:554
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:656
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:737
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:885
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:925
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1302
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1370
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:928
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:975
 msgid "Background Color"
@@ -2184,8 +2189,8 @@ msgstr ""
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:297
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:426
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:461
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:899
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:939
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:908
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:948
 msgid "Border"
 msgstr ""
 
@@ -2195,7 +2200,7 @@ msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:243
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:366
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:802
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:811
 msgid "Width"
 msgstr ""
 
@@ -2222,23 +2227,23 @@ msgid "Border Hover"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:352
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:770
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:779
 msgid "Notification"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:356
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:778
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:930
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:993
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1071
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1133
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1198
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1444
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:787
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:944
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1007
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1085
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1147
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1212
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1458
 msgid "Margin"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:384
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:835
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:844
 msgid "Box Shadow"
 msgstr ""
 
@@ -2255,20 +2260,20 @@ msgid "Notification Error"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:482
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:90
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:99
 msgid "Fields"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:494
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:188
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:197
 msgid "Hide Label"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:497
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:328
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:423
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:478
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:558
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:342
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:437
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:492
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:572
 msgid "Hide"
 msgstr ""
 
@@ -2277,12 +2282,12 @@ msgid "Show"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:512
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:159
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:168
 msgid "Placeholder"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:541
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:130
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:139
 msgid "Field Width"
 msgstr ""
 
@@ -2291,7 +2296,7 @@ msgid "Is required?"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:556
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:98
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:107
 msgid "Required"
 msgstr ""
 
@@ -2300,7 +2305,7 @@ msgid "Optional"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:594
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:206
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:215
 msgid "Form Settings"
 msgstr ""
 
@@ -2309,7 +2314,7 @@ msgstr ""
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/includes/frontend.php:13
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/contact_admin.php:133
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/contact_admin.php:134
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:969
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:978
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/newsletter_admin.php:124
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/registration_admin.php:107
 msgid "Submit"
@@ -2332,26 +2337,26 @@ msgid "Block"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:637
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:230
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:244
 msgid "Style"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:675
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1135
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1144
 msgid "This is a preview of how the success notification will look"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:679
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1139
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1148
 msgid "This is a preview of how the error notification will look"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:724
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:735
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:769
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1012
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1023
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1059
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1021
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1032
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1068
 #. translators: %s: Setting name
 #. translators: %s is setting name.
 msgid "The %s setting is required!"
@@ -2359,18 +2364,18 @@ msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:725
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/class-themeisle-content-forms-beaver-newsletter.php:111
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1013
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1022
 #: obfx_modules/content-forms/includes/widgets-admin/elementor/newsletter_admin.php:223
 msgid "Access Key"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:736
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1024
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1033
 msgid "List id"
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:750
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1038
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1047
 #. translators: %s: Field name
 #. translators: %s is field name.
 msgid ""
@@ -2379,7 +2384,7 @@ msgid ""
 msgstr ""
 
 #: obfx_modules/content-forms/includes/widgets-admin/beaver/beaver_widget_base.php:770
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1060
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:1069
 msgid "Send to Email Address"
 msgstr ""
 
@@ -2604,60 +2609,60 @@ msgstr ""
 msgid "Display Name"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:122
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:131
 msgid "Key"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:174
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:183
 msgid "Form Fields"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:226
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:235
 msgid "Form"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:396
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:707
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:405
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:716
 msgid "Text Padding"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:453
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:560
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:750
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:462
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:569
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:759
 msgid "Border Color"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:488
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:595
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:497
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:604
 msgid "Border Width"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:503
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:610
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:695
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:849
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:901
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:512
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:619
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:704
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:863
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:915
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:850
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:552
 msgid "Border Radius"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:519
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:528
 msgid "Focus"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:721
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1323
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:730
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1337
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:953
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:600
 msgid "Hover"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:869
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:878
 msgid "Success"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:909
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:918
 msgid "Error"
 msgstr ""
 
@@ -2967,157 +2972,157 @@ msgstr ""
 msgid "Post Type Grid"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:126
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:140
 msgid "All Categories"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:183
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:764
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:197
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:778
 msgid "Grid Options"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:244
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:826
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:258
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:840
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:529
 msgid "Items"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:245
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:259
 msgid "How many items?"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:255
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:269
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:267
 msgid "Columns"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:274
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:288
 msgid "Order by"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:279
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:293
 msgid "Modified date"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:280
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:294
 msgid "Comment count"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:304
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:717
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1432
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:318
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:731
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1446
 msgid "Pagination"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:334
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:348
 msgid "Full size"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:358
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:372
 msgid "Image height"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:434
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:448
 msgid "Tag"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:470
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1013
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:484
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1027
 msgid "Meta"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:508
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:522
 msgid "No. of Categories"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:509
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:523
 msgid "How many categories to display?"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:522
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:536
 msgid "No. of Tags"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:523
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:537
 msgid "How many tags to display?"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:534
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:548
 msgid "Remove icons"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:568
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:582
 msgid "Show full content"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:579
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:593
 msgid "Length (words)"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:580
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:594
 msgid "Length of content (words)"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:646
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:660
 msgid "Button alignment"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:662
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:676
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/pricing-table.php:323
 msgid "Justified"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:773
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:787
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:476
 msgid "Columns margin"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:795
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:809
 #: obfx_modules/elementor-extra-widgets/widgets/elementor/services.php:498
 msgid "Rows margin"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1053
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1067
 msgid "Icons spacing"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1393
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1407
 msgid "Button padding"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1410
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1424
 msgid "Button border radius"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1580
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1594
 msgid "Previous"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1581
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1595
 msgid "Next"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1718
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1732
 msgid "No reviews"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1718
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1732
 msgid "1 review"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1718
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1732
 msgid "% reviews"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1720
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1734
 msgid "No comments"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1720
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1734
 msgid "1 comment"
 msgstr ""
 
-#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1720
+#: obfx_modules/elementor-extra-widgets/widgets/elementor/posts-grid.php:1734
 msgid "% comments"
 msgstr ""
 
@@ -3689,47 +3694,47 @@ msgid ""
 "policy."
 msgstr ""
 
-#: obfx_modules/policy-notice/init.php:370
+#: obfx_modules/policy-notice/init.php:380
 msgid "Not Set"
 msgstr ""
 
-#: obfx_modules/policy-notice/init.php:373
+#: obfx_modules/policy-notice/init.php:383
 msgid "Default Core Policy"
 msgstr ""
 
-#: obfx_modules/policy-notice/init.php:404
+#: obfx_modules/policy-notice/init.php:414
 msgid ""
 "Allow OrbitFox to display a bottom bar with info about the website Private "
 "Policy."
 msgstr ""
 
-#: obfx_modules/policy-notice/init.php:407
+#: obfx_modules/policy-notice/init.php:417
 msgid "Policy description"
 msgstr ""
 
-#: obfx_modules/policy-notice/init.php:408
+#: obfx_modules/policy-notice/init.php:418
 msgid ""
 "This website uses cookies to improve your experience. We'll assume you "
 "accept this policy as long as you are using this website"
 msgstr ""
 
-#: obfx_modules/policy-notice/init.php:411
+#: obfx_modules/policy-notice/init.php:421
 msgid "Policy Page"
 msgstr ""
 
-#: obfx_modules/policy-notice/init.php:415
+#: obfx_modules/policy-notice/init.php:425
 msgid "Policy Button Label"
 msgstr ""
 
-#: obfx_modules/policy-notice/init.php:416
+#: obfx_modules/policy-notice/init.php:426
 msgid "View Policy"
 msgstr ""
 
-#: obfx_modules/policy-notice/init.php:419
+#: obfx_modules/policy-notice/init.php:429
 msgid "Accept Cookie Button Label"
 msgstr ""
 
-#: obfx_modules/policy-notice/init.php:420
+#: obfx_modules/policy-notice/init.php:430
 msgid "Accept"
 msgstr ""
 
@@ -3833,12 +3838,8 @@ msgid ""
 "SVG files can contain malicious code if not properly sanitized."
 msgstr ""
 
-#: obfx_modules/svg-uploads/init.php:119
+#: obfx_modules/svg-uploads/init.php:166
 msgid "You are not allowed to upload files."
-msgstr ""
-
-#: obfx_modules/svg-uploads/init.php:124
-msgid "This SVG can not be sanitized!"
 msgstr ""
 
 #: obfx_modules/template-directory/init.php:41
@@ -3915,6 +3916,10 @@ msgstr ""
 msgid "Show share buttons for Facebook, X and LinkedIn only, on the left side."
 msgstr ""
 
+#: themeisle-companion.php:134
+msgid "Community Forum"
+msgstr ""
+
 #: vendor/codeinwp/full-width-page-templates/class-full-width-templates.php:42
 msgid "Page Builder - Full Width - Blank"
 msgstr ""
@@ -3953,38 +3958,38 @@ msgctxt "How many posts to skip."
 msgid "Offset"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:467
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:574
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:476
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:583
 msgctxt "Border Control"
 msgid "Border Type"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:471
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:578
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:480
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:587
 msgctxt "Border Control"
 msgid "Solid"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:472
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:579
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:481
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:588
 msgctxt "Border Control"
 msgid "Double"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:473
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:580
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:482
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:589
 msgctxt "Border Control"
 msgid "Dotted"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:474
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:581
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:483
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:590
 msgctxt "Border Control"
 msgid "Dashed"
 msgstr ""
 
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:475
-#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:582
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:484
+#: obfx_modules/content-forms/includes/widgets-admin/elementor/elementor_widget_base.php:591
 msgctxt "Border Control"
 msgid "Groove"
 msgstr ""
